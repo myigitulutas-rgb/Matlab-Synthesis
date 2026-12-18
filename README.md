@@ -14,11 +14,3 @@ A MATLAB project that generates multi-voice synthesized music (`Fugue2_Synthesis
 - **Environment:** MATLAB
 - **Core Concepts:** Signals and Systems, Digital Audio Synthesis, ADSR Envelope Shaping, Harmonic Series
 
-## Project Structure
-
-```text
-.
-├── main.m                    # Main script that builds and exports the audio
-├── Fugue2_Synthesis.wav      # Generated multi-voice audio output
-├── report.pdf                # Technical lab report (if included)
-└── README.md
